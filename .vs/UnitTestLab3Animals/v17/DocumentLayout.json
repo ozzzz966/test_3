@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|c:\\users\\olesya\\desktop\\testlab3\\unittestlab3animals\\unittestlab3animals\\features\\bookingapi.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\features\\bookingapi.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\unittestlab3animals\\features\\dogapi.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\features\\dogapi.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\unittestlab3animals\\helpers\\bookingrestclienthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\helpers\\bookingrestclienthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\unittestlab3animals\\steps\\bookingapisteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\steps\\bookingapisteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\unittestlab3animals\\steps\\dogapisteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\steps\\dogapisteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\unittestlab3animals\\helpers\\restclienthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE5FAF0-605D-474A-8F3D-82FD8ED241A9}|UnitTestLab3Animals\\UnitTestLab3Animals.csproj|solutionrelative:unittestlab3animals\\helpers\\restclienthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 340,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 60,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingApiSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Steps\\BookingApiSteps.cs",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Steps\\BookingApiSteps.cs",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Steps\\BookingApiSteps.cs",
+              "RelativeToolTip": "UnitTestLab3Animals\\Steps\\BookingApiSteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:28:16.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingRestClientHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Helpers\\BookingRestClientHelper.cs",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Helpers\\BookingRestClientHelper.cs",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Helpers\\BookingRestClientHelper.cs",
+              "RelativeToolTip": "UnitTestLab3Animals\\Helpers\\BookingRestClientHelper.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:27:28.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingApi.feature",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Features\\BookingApi.feature",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Features\\BookingApi.feature",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Features\\BookingApi.feature",
+              "RelativeToolTip": "UnitTestLab3Animals\\Features\\BookingApi.feature",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-29T13:26:59.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DogApiSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Steps\\DogApiSteps.cs",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Steps\\DogApiSteps.cs",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Steps\\DogApiSteps.cs",
+              "RelativeToolTip": "UnitTestLab3Animals\\Steps\\DogApiSteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:20:18.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestClientHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Helpers\\RestClientHelper.cs",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Helpers\\RestClientHelper.cs",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Helpers\\RestClientHelper.cs",
+              "RelativeToolTip": "UnitTestLab3Animals\\Helpers\\RestClientHelper.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:19:46.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DogApi.feature",
+              "DocumentMoniker": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Features\\DogApi.feature",
+              "RelativeDocumentMoniker": "UnitTestLab3Animals\\Features\\DogApi.feature",
+              "ToolTip": "C:\\Users\\Olesya\\Desktop\\TestLab3\\UnitTestLab3Animals\\UnitTestLab3Animals\\Features\\DogApi.feature",
+              "RelativeToolTip": "UnitTestLab3Animals\\Features\\DogApi.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-29T13:18:50.639Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
